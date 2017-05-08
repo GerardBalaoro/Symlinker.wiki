@@ -4,7 +4,7 @@ Symlinker is only an interface and wrapper for the classic `mklink` command. It
 
 _Screenshot:_
 
-![](https://raw.githubusercontent.com/wiki/GerardBalaoro/symlinker/Screenshot.png)
+![](https://raw.githubusercontent.com/wiki/GerardBalaoro/symlinker/Screenshot.jpg)
 
 _The product is only in alpha stage and might still have some bugs._ 
 
